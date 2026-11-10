@@ -1,0 +1,21 @@
+"Animal / breed","Reference height","Actual shoulder height (cm)","PowerPoint shoulder height (cm)","Source","URL"
+"Chihuahua","5–8 in",16.51,2.48,"AKC breed profile","https://www.akc.org/dog-breeds/chihuahua/"
+"Dachshund (standard)","8–9 in",21.59,3.24,"AKC breed profile / size guidance","https://www.akc.org/dog-breeds/dachshund/"
+"Sphynx cat","Estimate",23,3.45,"Working estimate; CFA breed description","https://cfa.org/breed/sphynx/"
+"Scottish Fold cat","Estimate",25,3.75,"Working estimate; CFA breed description","https://cfa.org/breed/scottish-fold/"
+"Salmiak cat (Finnish)","Estimate",25,3.75,"Typical domestic-cat estimate; salmiak is a coat phenotype","—"
+"Bichon Frise","9.5–11.5 in",26.67,4,"AKC breed standard","https://www.akc.org/dog-breeds/bichon-frise/"
+"Ragdoll cat","Estimate",28,4.2,"Working estimate; CFA breed description","https://cfa.org/breed/ragdoll/"
+"Shiba Inu (male)","14.5–16.5 in",39.37,5.91,"AKC breed standard","https://www.akc.org/dog-breeds/shiba-inu/"
+"Chow Chow","17–20 in",46.99,7.05,"AKC breed standard","https://www.akc.org/dog-breeds/chow-chow/"
+"Blue Heeler (male)","18–20 in",48.26,7.24,"AKC Australian Cattle Dog breed profile","https://www.akc.org/dog-breeds/australian-cattle-dog/"
+"Eurasian Lynx (male)","Measured median",53.6,8.04,"Marti et al. (2018), Wildlife Biology","https://doi.org/10.2981/wlb.00432"
+"Australian Dingo","44–62 cm",53,7.95,"Australian Museum, midpoint of published range","https://australian.museum/learn/animals/mammals/dingo/"
+"Labrador Retriever (male)","22.5–24.5 in",59.69,8.95,"AKC breed standard","https://www.akc.org/dog-breeds/labrador-retriever/"
+"German Shepherd (male)","24–26 in",63.5,9.53,"AKC breed standard","https://www.akc.org/dog-breeds/german-shepherd-dog/"
+"Rottweiler (male)","24–27 in",64.77,9.72,"AKC breed standard","https://www.akc.org/dog-breeds/rottweiler/"
+"Japanese Akita Inu (male)","25–27.5 in",66.68,10,"AKC Foundation Stock Service breed standard","https://www.akc.org/dog-breeds/japanese-akitainu/"
+"Tibetan Mastiff (male)","Preferred 26–29 in",69.85,10.48,"AKC breed study guide (preferred range)","https://www.akc.org/dog-breeds/tibetan-mastiff/"
+,,,,,
+"Scale used: 1:6.67 (actual shoulder height × 0.15) ",,,,,
+"14-inch laptop width at this scale: 4.8cm",,,,,

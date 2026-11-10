@@ -1,2 +1,11 @@
 stimulus-id,nickname,english,scientific name
 b01,karasu,Large-billed crow,CorvusMacrorhynchosJaponensis
+b02,crested_pigeon,Crested pigeon,OcyphapsLophotes
+b03,golden_duck,Golden-eye duck,BucephalaClangula
+b04,uguisu,Japanese bush warbler,HorornisDiphoneCantans
+b05,whooperswan,Whooper swan,
+b06,japanesecrane,Red Crowned Crane,
+b07,raven,Northern Raven,Corvuscorax
+b08,duck,Mallard Duck,
+b09,rooster,Domestic rooster,
+b10,magpie,Australian Magpie,
